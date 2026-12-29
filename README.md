@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.17.0** (29/12/2026).
+Dernière version : **2.18.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,15 +14,13 @@ Dernière version : **2.17.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.17.0
+## Nouveautés de la version 2.18.0
 
 
-**Impôts : kilomètres domicile – travail de l'année (PC et Android)**
-- Dans la section Impôts (téléphone : Réglages › Impôts ; PC : menu **Impôts › Jours travaillés et kilomètres…**).
-- Vous indiquez votre **gare d'attache** et la distance entre votre domicile et cette gare (un trajet).
-- L'application double cette distance (aller-retour) : c'est le nombre de km d'un jour travaillé (PS / FS, hors repos et grève).
-- Total de l'année = jours travaillés × km d'une journée, avec une colonne **Km** dans le tableau par mois.
-- **Détail par jour** : les km de chaque jour, modifiables à la main (vide = calcul automatique).
-- Le résumé copié et l'export CSV (colonne Km aller-retour) les reprennent. Même calcul sur le PC et le téléphone.
-- Rappel : aux impôts, la distance est limitée à 40 km par trajet, sauf justification.
+**Commandes manquantes : vérification et recherche approfondie dans la boîte mail (PC et Android)**
+- Téléphone : onglet **Commandes**, bloc « Commandes manquantes ». PC : menu **Fichier › Commandes manquantes…**
+- Liste les périodes sans aucune commande, des 12 derniers mois au plus jusqu'au dernier jour connu. Touchez (ou double-cliquez) une période pour la voir au planning.
+- **Chercher dans la boîte mail** (versions mail) : fouille **tous les dossiers** de la boîte (réception, archives, indésirables, corbeille… sauf envoyés et brouillons), depuis 60 jours avant le premier trou, sans tenir compte du dernier relevé. Rien n'est modifié dans la boîte.
+- Sont repris les bulletins « bulletin de commande » / « contrairement » de n'importe quel expéditeur, et les PDF de vos expéditeurs même avec un autre nom, s'ils se lisent comme un bulletin. Les bulletins déjà connus sont ignorés.
+- Les bulletins trouvés sont ajoutés au planning (et rangés). Le compte rendu dit dans quels dossiers ils étaient, combien étaient déjà connus, et quelles autres adresses envoient des bulletins (à ajouter aux expéditeurs). Il dit aussi les périodes qui restent sans commande : celles-là ne sont pas dans la boîte.
 
