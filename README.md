@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.24.0** (29/12/2026).
+Dernière version : **2.25.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,16 +14,13 @@ Dernière version : **2.24.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.24.0
+## Nouveautés de la version 2.25.0
 
 
-**PDF pour le comptable (PC et téléphone)** : Impôts › 4. Vérifier et exporter › « PDF pour le comptable » crée un document A4 propre et lisible, « Frais professionnels ANNÉE.pdf » :
-- synthèse en tête (jours travaillés, km retenus, frais réels ou 10 %, alerte s'il reste des jours sans commande) ;
-- 1. frais réels (trajets au barème kilométrique, repas, autres frais, total à reporter, allocations à ajouter) ;
-- 2. comparaison avec l'abattement de 10 % (estimation de l'impôt) ;
-- 3. trajets domicile – travail (domicile, gare d'attache, distance, limite des 40 km) ;
-- 4. jours travaillés par mois (jours, km, grève, descentes de nuit, repos, sans commande) ;
-- 5. détail de chaque jour travaillé (date, service, horaires, intitulé, km) ;
-- méthode de calcul, barèmes utilisés et justificatifs à conserver.
-Les sections 1 et 2 n'apparaissent que si la simulation est remplie (salaire). Le PC utilise le module reportlab (ajouté aux dépendances, intégré à l'exe).
+**Lecture de la fiche de paie (PC et téléphone)** : Impôts › 3. Frais réels ou 10 % ? › « Lire une fiche de paie (PDF)… ».
+- La fiche de **décembre** remplit le **salaire net imposable de l'année** (cumul annuel) et les **allocations exonérées** à ajouter (allocation de nuit du personnel sédentaire, repas, panier, déplacement, découcher). Les éléments imposables (« COMPT ALLOC… ») et les prestations familiales ne sont pas comptés.
+- Plusieurs fiches peuvent être choisies d'un coup : les allocations de chaque mois s'additionnent (elles ne figurent que sur la fiche de leur mois).
+- **Rien de personnel n'est gardé** : seulement le mois et les montants (jamais le nom, le matricule ni l'adresse) ; le PDF lui-même n'est pas conservé. « Oublier les fiches de l'année » les efface.
+- Le **PDF pour le comptable** ajoute le tableau des fiches lues (net imposable du mois, cumul, allocations) et l'origine du salaire.
+- Fiche en photo ou scannée (sans texte) : message clair, saisie à la main.
 
