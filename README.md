@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.19.0** (29/12/2026).
+Dernière version : **2.20.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,13 +14,12 @@ Dernière version : **2.19.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.19.0
+## Nouveautés de la version 2.20.0
 
 
-**Statistiques par lieu de travail (PC et Android)**
-- Téléphone : Réglages › **Statistiques**. PC : menu **Statistiques › Lieux travaillés…**
-- Pour l'année choisie (‹ ›) : jours travaillés par lieu et part en %, avec une barre par lieu, puis un tableau mois par mois et lieu par lieu.
-- Le lieu vient du **code de service** : chaque code est rattaché à un lieu. Pour un renfort (code utilisé à plusieurs endroits), « Selon l'intitulé » donne un lieu à chaque intitulé écrit sous la date. Écrire le même nom regroupe.
-- Par défaut, un code qui a plusieurs intitulés dans l'année est classé selon l'intitulé ; les autres sont « Non classé » jusqu'à ce qu'on leur donne un lieu.
-- Jours travaillés comme dans Impôts (PS / FS, hors repos et grève). Un jour compte une fois par lieu. « Copier le résumé » donne le texte.
+**Impôts : vérifier que le planning de l'année est complet (PC et Android)**
+- Dans Impôts, bouton **Vérifier que l'année est complète** : chaque jour du 1er janvier au 31 décembre (à aujourd'hui pour l'année en cours) doit avoir une commande.
+- Réponse « Planning complet », ou la liste des périodes sans commande (touchez / double-cliquez une période pour la voir au planning).
+- S'il manque des jours (versions mail) : **Chercher dans la boîte mail**, la même recherche que « Commandes manquantes » (tous les dossiers), depuis 60 jours avant le premier trou de l'année. Les bulletins trouvés sont ajoutés et les chiffres des impôts se mettent à jour.
+- PC : le bouton ouvre la fenêtre « Commandes manquantes » limitée à l'année.
 
