@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.18.0** (29/12/2026).
+Dernière version : **2.19.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,13 +14,13 @@ Dernière version : **2.18.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.18.0
+## Nouveautés de la version 2.19.0
 
 
-**Commandes manquantes : vérification et recherche approfondie dans la boîte mail (PC et Android)**
-- Téléphone : onglet **Commandes**, bloc « Commandes manquantes ». PC : menu **Fichier › Commandes manquantes…**
-- Liste les périodes sans aucune commande, des 12 derniers mois au plus jusqu'au dernier jour connu. Touchez (ou double-cliquez) une période pour la voir au planning.
-- **Chercher dans la boîte mail** (versions mail) : fouille **tous les dossiers** de la boîte (réception, archives, indésirables, corbeille… sauf envoyés et brouillons), depuis 60 jours avant le premier trou, sans tenir compte du dernier relevé. Rien n'est modifié dans la boîte.
-- Sont repris les bulletins « bulletin de commande » / « contrairement » de n'importe quel expéditeur, et les PDF de vos expéditeurs même avec un autre nom, s'ils se lisent comme un bulletin. Les bulletins déjà connus sont ignorés.
-- Les bulletins trouvés sont ajoutés au planning (et rangés). Le compte rendu dit dans quels dossiers ils étaient, combien étaient déjà connus, et quelles autres adresses envoient des bulletins (à ajouter aux expéditeurs). Il dit aussi les périodes qui restent sans commande : celles-là ne sont pas dans la boîte.
+**Statistiques par lieu de travail (PC et Android)**
+- Téléphone : Réglages › **Statistiques**. PC : menu **Statistiques › Lieux travaillés…**
+- Pour l'année choisie (‹ ›) : jours travaillés par lieu et part en %, avec une barre par lieu, puis un tableau mois par mois et lieu par lieu.
+- Le lieu vient du **code de service** : chaque code est rattaché à un lieu. Pour un renfort (code utilisé à plusieurs endroits), « Selon l'intitulé » donne un lieu à chaque intitulé écrit sous la date. Écrire le même nom regroupe.
+- Par défaut, un code qui a plusieurs intitulés dans l'année est classé selon l'intitulé ; les autres sont « Non classé » jusqu'à ce qu'on leur donne un lieu.
+- Jours travaillés comme dans Impôts (PS / FS, hors repos et grève). Un jour compte une fois par lieu. « Copier le résumé » donne le texte.
 
