@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.20.0** (29/12/2026).
+Dernière version : **2.20.1** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,12 +14,11 @@ Dernière version : **2.20.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.20.0
+## Nouveautés de la version 2.20.1
 
 
-**Impôts : vérifier que le planning de l'année est complet (PC et Android)**
-- Dans Impôts, bouton **Vérifier que l'année est complète** : chaque jour du 1er janvier au 31 décembre (à aujourd'hui pour l'année en cours) doit avoir une commande.
-- Réponse « Planning complet », ou la liste des périodes sans commande (touchez / double-cliquez une période pour la voir au planning).
-- S'il manque des jours (versions mail) : **Chercher dans la boîte mail**, la même recherche que « Commandes manquantes » (tous les dossiers), depuis 60 jours avant le premier trou de l'année. Les bulletins trouvés sont ajoutés et les chiffres des impôts se mettent à jour.
-- PC : le bouton ouvre la fenêtre « Commandes manquantes » limitée à l'année.
+**Descentes de nuit comptées comme couvertes (PC et Android)**
+- Le lendemain de la dernière nuit d'une série (descente de nuit, « DN » au planning) n'a pas de service sur le bulletin : il était compté « sans commande ».
+- Ces jours sont maintenant couverts dans Impôts (jours sans commande, « Vérifier que l'année est complète ») et dans « Commandes manquantes ». Ils ne comptent pas comme un jour travaillé de plus (la nuit compte le jour de sa prise de service).
+- Impôts affiche leur nombre (« descentes de nuit N ») ; le résumé copié aussi.
 
