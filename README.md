@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.21.0** (29/12/2026).
+Dernière version : **2.22.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,13 +14,12 @@ Dernière version : **2.21.0** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.21.0
+## Nouveautés de la version 2.22.0
 
 
-**Impôts : simulation « frais réels ou abattement de 10 % ? » (PC et Android)**
-- Téléphone : Réglages › Impôts, carte « Frais réels ou abattement de 10 % ? ». PC : bouton **Frais réels ou 10 % ?…** de la fenêtre Impôts.
-- On indique : salaire net imposable de l'année, allocations exonérées à ajouter, puissance de la voiture (électrique ou non), parts du foyer, prix moyen d'un repas et autres frais justifiés.
-- L'application reprend les jours travaillés et les kilomètres de la section Impôts (limités à 40 km par trajet, réglable), calcule les frais kilométriques (barème officiel), les frais de repas (prix − 5,45 €) et compare les deux revenus imposables et l'impôt estimé.
-- Réponse claire : « Frais réels plus avantageux : environ N € d'impôt en moins » ou « L'abattement de 10 % reste plus avantageux », avec le détail.
-- Barèmes officiels les plus récents (revenus 2025) dans `regles.json`, communs au PC et au téléphone, à mettre à jour chaque année. Estimation sans décote, réductions ni crédits d'impôt.
+**Impôts : distance domicile – gare d'attache calculée automatiquement (PC et Android)**
+- Dans Impôts › Kilomètres, bouton **Calculer la distance en ligne** (PC : « Calculer la distance… »).
+- On indique son domicile (adresse, ou au moins la commune) et sa gare d'attache. L'application trouve les deux lieux et calcule le trajet routier le plus court avec le service public de cartographie de l'IGN (Géoplateforme, gratuit, sans compte).
+- Elle affiche les lieux trouvés (à vérifier), la distance et le temps de trajet. **Utiliser** remplit les km : chaque jour travaillé compte ensuite l'aller-retour, et la simulation frais réels les reprend.
+- L'adresse n'est envoyée qu'à ce service, au moment du calcul. La saisie à la main reste possible.
 
