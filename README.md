@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.23.1** (29/12/2026).
+Dernière version : **2.24.0** (29/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,8 +14,16 @@ Dernière version : **2.23.1** (29/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.23.1
+## Nouveautés de la version 2.24.0
 
 
-**Correction (téléphone)** : dans Impôts › 4. Vérifier et exporter, le bouton « Vérifier que l'année est complète » affichait « Erreur de l'application » (un élément de la page avait disparu lors de la réorganisation 2.23.0). Le PC n'était pas touché.
+**PDF pour le comptable (PC et téléphone)** : Impôts › 4. Vérifier et exporter › « PDF pour le comptable » crée un document A4 propre et lisible, « Frais professionnels ANNÉE.pdf » :
+- synthèse en tête (jours travaillés, km retenus, frais réels ou 10 %, alerte s'il reste des jours sans commande) ;
+- 1. frais réels (trajets au barème kilométrique, repas, autres frais, total à reporter, allocations à ajouter) ;
+- 2. comparaison avec l'abattement de 10 % (estimation de l'impôt) ;
+- 3. trajets domicile – travail (domicile, gare d'attache, distance, limite des 40 km) ;
+- 4. jours travaillés par mois (jours, km, grève, descentes de nuit, repos, sans commande) ;
+- 5. détail de chaque jour travaillé (date, service, horaires, intitulé, km) ;
+- méthode de calcul, barèmes utilisés et justificatifs à conserver.
+Les sections 1 et 2 n'apparaissent que si la simulation est remplie (salaire). Le PC utilise le module reportlab (ajouté aux dépendances, intégré à l'exe).
 
