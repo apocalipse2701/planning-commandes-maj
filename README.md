@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.28.0** (31/12/2026).
+Dernière version : **2.29.0** (31/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,8 +14,13 @@ Dernière version : **2.28.0** (31/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.28.0
+## Nouveautés de la version 2.29.0
 
 
-**Téléphone : onglet « Déplacements »** en bas de l'écran, entre Commandes et Réglages (demande de l'utilisateur). Le relevé de déplacements y est (il n'est plus dans Réglages). Les 4 onglets tiennent sur une ligne, même sur un petit écran. Caché dans la version « lecture ». Rien ne change sur le PC (menu Déplacements).
+**Relevé de déplacements : partie « Paramètres du relevé » (PC et téléphone)** (demande de l'utilisateur) :
+- L'écran du mois ne garde que l'essentiel : mois, jours cochés, préparer la page, « déclaré », et une ligne **Paramètres du relevé** qui résume les réglages (domicile, transport, motif, lieux à compléter).
+- **Paramètres du relevé** (téléphone : ligne de l'onglet Déplacements, avec retour ; PC : bouton de la fenêtre et menu Déplacements › Paramètres du relevé…) : domicile et transport, fiche du site (motif, précision), et **tous les lieux des 12 derniers mois** (plus seulement ceux du mois), avec « Calculer tous les lieux ».
+- Téléphone : chaque lieu est présenté sur plusieurs lignes lisibles (déplacement, ville, département · km · minutes).
+
+**Correction (PC)** : la fenêtre « Messages de confirmation » plantait à l'ouverture depuis la version 2.14.0 (3 lignes de la fenêtre DII copiées au mauvais endroit). Elle s'ouvre de nouveau.
 
