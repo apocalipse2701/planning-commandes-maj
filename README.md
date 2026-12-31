@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.26.0** (31/12/2026).
+Dernière version : **2.27.0** (31/12/2026).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,13 +14,13 @@ Dernière version : **2.26.0** (31/12/2026).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.26.0
+## Nouveautés de la version 2.27.0
 
 
-**Relevé de déplacements (PC et téléphone)** : PC, menu **Déplacements › Relevé du mois…** ; téléphone, Réglages › **Relevé de déplacements**.
-- Les jours du mois viennent des commandes : on coche les lieux qui sont des déplacements (tous leurs jours sont cochés), puis on coche ou décoche un jour à part.
-- Pour chaque lieu : ville, département, distance et temps de trajet depuis le domicile, avec « Calculer » (cartographie IGN).
-- Heures déclarées : départ = prise de service moins le trajet, retour = fin de service plus le trajet ; une nuit qui finit le mois suivant coche « en cours en fin de mois ».
-- **Préparer la page du site (HTML)** : une page du mois avec un **favori** à glisser dans la barre du navigateur. Sur le site des relevés, chaque clic sur le favori ouvre « Nouveau déplacement » et remplit la fiche suivante (les déplacements déjà saisis sont sautés) ; option « Enregistrer tout seul ». Le favori ne valide et n'envoie **jamais** le relevé.
-- Suivi : « Marquer le mois comme déclaré ».
+**Relevé de déplacements prérempli d'après la commande (PC et téléphone)** :
+- Les trajets écrits sur la commande (« AUTO 12:38 – 13:28 / PS 13:28 / FS 22:35 / AUTO 22:35 – 23:25 », ou TC / DAT) donnent directement les heures de départ et d'arrivée, à l'aller et au retour, et le mode de transport (AUTO = automobile, TC = train). Un trajet qui passe minuit tombe sur le bon jour.
+- Un jour avec un trajet sur la commande est **coché d'office** ; un lieu peut être réglé « Selon la commande », « Toujours » ou « Jamais », et chaque jour reste modifiable.
+- La ville est tirée du libellé de la commande (« … Gare de X … », « … à X … », « Agent Circulation X … »), sinon de l'intitulé.
+- **Calculer tous les lieux** : km et département de tous les lieux du mois en une fois (cartographie IGN).
+- Le temps de trajet d'un lieu ne sert plus que si la commande n'en donne pas.
 
