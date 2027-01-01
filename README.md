@@ -1,6 +1,6 @@
 # Planning Commandes — mises à jour
 
-Dernière version : **2.30.0** (01/01/2027).
+Dernière version : **2.31.0** (01/01/2027).
 
 | | Version manuelle | Version « mail » (commandes relevées dans la boîte mail) |
 |---|---|---|
@@ -14,14 +14,11 @@ Dernière version : **2.30.0** (01/01/2027).
 Une fois installées, l'application et le programme PC se mettent à jour d'eux-mêmes à partir d'ici.
 Toutes les versions : [Releases](https://github.com/apocalipse2701/planning-commandes-maj/releases).
 
-## Nouveautés de la version 2.30.0
+## Nouveautés de la version 2.31.0
 
 
-**Réveils avant les services du matin (appli Android)** (demande de l'utilisateur) : Réglages › **Réveils du matin**.
-- Le téléphone sonne avant chaque service du matin, même verrouillé et sans ouvrir l'application : par défaut **3 réveils à 5 minutes d'intervalle**, le premier **60 minutes avant le départ** du trajet écrit sur la commande (AUTO, TC), sinon avant la prise de service.
-- Réglable : créneau des services du matin (prise de service de 03:00 à 08:00 par défaut), minutes avant, départ ou prise de service, nombre de réveils (1 à 5), intervalle (2 à 15 min), sonnerie (sonneries d'alarme du téléphone), vibreur, durée de « Répéter ».
-- Liste des réveils des 14 prochains jours : un jour peut être décoché (congé, covoiturage…). Repos, congés et jours de grève ne sonnent jamais ; une nouvelle commande ou un contrairement met les réveils à jour tout seul.
-- Écran du réveil par-dessus l'écran verrouillé : **Arrêter** / **Répéter**. Bouton **Essayer** (sonne dans 10 s). Les réveils sont reprogrammés après un redémarrage du téléphone.
-- L'état est affiché (prochain réveil) avec un bouton pour chaque autorisation Android manquante (notifications, alarmes exactes, écran plein).
-- Android seulement : le PC et la page web ne peuvent pas faire sonner le téléphone.
+**Réveils du matin (appli Android)** (demande de l'utilisateur) :
+- **Intensité de la sonnerie** au choix dans Réglages › Réveils du matin : volume d'alarme du téléphone, très douce (20 %), douce (40 %), moyenne (60 %), forte (80 %) ou maximale (100 %). Le volume des alarmes est réglé pendant le réveil puis remis comme avant. Le bouton « Essayer » utilise l'intensité choisie.
+- **Réveil de secours** : si aucun réveil du jour n'a été arrêté, un dernier réveil sonne 3, 5 ou 10 minutes après le dernier (5 par défaut), au volume maximal avec le vibreur. « Répéter » ne compte pas comme arrêté. Il peut être désactivé. Il apparaît dans la liste des prochains réveils.
+- La sonnerie est maintenant jouée par l'application elle-même (service au premier plan) ; si Android le refuse, l'ancienne méthode (son de la notification) prend le relais.
 
